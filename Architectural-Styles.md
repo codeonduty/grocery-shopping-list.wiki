@@ -13,4 +13,15 @@
 
 *This system division can be difficult to design and implement due to having many layers
 
-# sdgbsrdth
+# Representational state transfer
+*The shopping list architecture is restful and therefore ,it has certain constraints associated with it
+
+*The server and client evolves separately ,that is modification made to the client interface may not affect the server structure 
+
+*Each shopping list session is not retained by the server
+
+*Proxy servers can be added in the system, and this will allow to show the most frequently purchased product by each users at the beginning of the catalogue.
+
+*shoppers have no knowledge regarding the intermediate connections made between the website and servers involved
+
+*This architecture make use of standard interfaces for the request and response ,that is the shoppers access multiple resources on the website using server-provided links,(example ,clicking on the product and going to the url that will give the product description )
