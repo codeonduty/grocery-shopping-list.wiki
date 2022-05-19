@@ -57,13 +57,19 @@ explaining the system processes and how they communicate
 as well as the physical connections between distributed parts
 
 * Device nodes include:
+
 -client device which can either be a mobile cellphone or a computer
+
 -Website server hardware
+
 -Market device
 
 *Execution Environment Nodes includes:
+
 	-Internet browser
+
 	-website server
+
 	-Market server
 
 *Client device composes of an ENN browser which builds artifact 
