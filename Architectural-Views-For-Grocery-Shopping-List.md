@@ -82,3 +82,18 @@ configured by HTML client.
 
 *The website will request an artifact consisting of all products made available by the companies and these products will be stored in the website server and delivered to the users.
 
+# Scenarios
+
+## list of steps defining interactions
+between a role and a system to achieve some goal
+
+*User creates a profile to be verified and authorized to use the website.
+
+*Sellers/developers add items to the website catalogue .
+
+*User browse the website catalogue to find products.
+
+*User add products to cart and checkout or add the products tot eh wish list.
+
+*Sellers can remove outdated products to add latest product that are on high demand.
+
