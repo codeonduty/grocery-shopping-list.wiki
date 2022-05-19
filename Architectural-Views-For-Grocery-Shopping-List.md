@@ -13,3 +13,5 @@
 *Items can be added and removed from the list.
 
 *The customer is able to see the total price of objects in the list before they checkout to purchase the product.
+
+# Development View
