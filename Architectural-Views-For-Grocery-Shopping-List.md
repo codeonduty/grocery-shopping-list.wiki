@@ -51,4 +51,28 @@ explaining the system processes and how they communicate
 
 *User then logs out the website.
 
+# Physical View
+
+## The physical view is concerned with the physical distribution of the system,
+as well as the physical connections between distributed parts
+
+* Device nodes include:
+-client device which can either be a mobile cellphone or a computer
+-Website server hardware
+-Market device
+
+*Execution Environment Nodes includes:
+	-Internet browser
+	-website server
+	-Market server
+
+*Client device composes of an ENN browser which builds artifact 
+configured by HTML client.
+*The client makes a request to the website device server which stores all the products artifacts into the database. 
+
+*The website server-device model will act as client for  the server “market device server model”.
+
+*Market server model is essentially a collection of companies that want their products available on the website.
+
+*The website will request an artifact consisting of all products made available by the companies and these products will be stored in the website server and delivered to the users.
 
