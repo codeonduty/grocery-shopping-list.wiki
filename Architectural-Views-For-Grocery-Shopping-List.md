@@ -32,3 +32,23 @@
 
 *Modules accompanied by the library includes adding and removing the products into the shopping cart component.
 
+# Process View
+
+## The process view is concerned with the dynamic aspects of the system,
+explaining the system processes and how they communicate
+
+*User enters the credentials to login the website, if one is incorrect the user remain logged out until they register the new profile or enter the authenticated credentials.
+
+*User access their profile and access the available products on the website.
+
+*user click on items to asses the product review.
+
+*If the user have interest in buying the item they can add the product to the cart or /and Wishlist otherwise they can go back to browse the catalogue .
+
+*User can go to the cart to review chosen products, and they can remove the product from the cart.
+
+*User can view total cost of all products and checkout.
+
+*User then logs out the website.
+
+
